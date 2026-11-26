@@ -42,6 +42,7 @@
 
 - [ARDUINO_IDE](https://github.com/ishandahake040-pixel/ARDUINO_IDE)
 - [cpp-practice](https://github.com/ishandahake040-pixel/cpp-practice)
+- [CHESS ENGINE](https://github.com/ishandahake040-pixel/CHESS-ENGINE-)
 
 ---
 
